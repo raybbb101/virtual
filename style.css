@@ -1,0 +1,30 @@
+[hidden]{display:none!important}
+:root{color-scheme:dark;--bg:#060508;--ink:#efe6f2;--mut:#9b8fa2;--acc:#c9a6ff;--panel:rgba(18,14,24,.82)}
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;background:var(--bg);color:var(--ink);font:14px/1.6 "Zen Maru Gothic",system-ui,sans-serif;overflow:hidden}
+#stage{position:fixed;inset:0;display:flex;align-items:center;justify-content:center}
+#rig{will-change:transform;transform-origin:53% 40%}
+#avatar{display:block}
+#intro{position:fixed;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:10px;text-align:center;padding:24px;background:radial-gradient(ellipse at center,rgba(6,5,8,.55),rgba(6,5,8,.92))}
+#intro h1{margin:0;font:700 34px/1.2 "JetBrains Mono",monospace;letter-spacing:.08em;color:var(--acc);text-shadow:0 0 14px rgba(201,166,255,.6)}
+#intro p{margin:0;max-width:30em}
+#intro .small{color:var(--mut);font-size:12px}
+#intro .err{color:#ff9db0}
+button,select{font:inherit;color:var(--ink);background:#2a2034;border:1px solid #4a3a5a;border-radius:999px;padding:6px 14px;cursor:pointer}
+button:hover{background:#3a2c48}
+#start{font-size:17px;padding:10px 28px;margin-top:8px;background:#5a3a86;border-color:#8a64c4}
+#start:disabled{opacity:.6;cursor:wait}
+#panel{position:fixed;left:14px;bottom:14px;width:250px;padding:12px 14px;border-radius:14px;background:var(--panel);backdrop-filter:blur(6px);display:flex;flex-direction:column;gap:6px;font-size:13px}
+#panel[hidden]{display:none}
+#panel .row{display:flex;gap:6px;align-items:center}
+#panel .row button{padding:3px 10px;font-size:12px}
+#panel label{display:flex;flex-direction:column;color:var(--mut)}
+#panel label.check{flex-direction:row;gap:6px;align-items:center;color:var(--ink)}
+#panel input[type=range]{accent-color:var(--acc)}
+#panel select{border-radius:8px;padding:3px 8px;margin-top:2px}
+#status{color:#777}
+#status.on{color:#7dffa8}
+#status.lost{color:#ffb86b}
+.meters{display:flex;justify-content:space-between;color:var(--mut);font-size:12px}
+.meters b{color:var(--ink);font-family:"JetBrains Mono",monospace}
+#cam{position:fixed;right:14px;bottom:14px;width:200px;border-radius:10px;transform:scaleX(-1);opacity:.85;border:1px solid #4a3a5a}
